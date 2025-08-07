@@ -1,0 +1,11 @@
+node_modules
+npm-debug.log
+.env
+results
+.git
+.gitignore
+*.md
+!README.md
+*.pdf
+*.txt
+.history

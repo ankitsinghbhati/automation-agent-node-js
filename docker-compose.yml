@@ -1,0 +1,20 @@
+version: '3'
+
+services:
+  browser-agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      # Mount results directory to persist test results and logs
+      - ./results:/app/results
+      # Mount credentials file for easy updates without rebuilding
+      - ./data:/app/data
+    environment:
+      - NODE_ENV=production
+      - HEADLESS=true
+      - TARGET_URL=https://demo.applitools.com/hackathonV2.html
+      - CREDENTIALS_FILE=data/credentials.csv
+      - LOG_LEVEL=INFO
+    # Allow container to fail gracefully
+    init: true

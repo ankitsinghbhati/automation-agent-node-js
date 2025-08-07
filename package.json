@@ -1,0 +1,34 @@
+{
+  "name": "browser-automation-agent",
+  "version": "1.0.0",
+  "description": "A Node.js-based browser automation tool that simulates end-to-end login/logout testing scenarios",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/index.test.js",
+    "docker:build": "docker-compose build",
+    "docker:run": "docker-compose up",
+    "docker:run:detached": "docker-compose up -d",
+    "prepare:env": "cp sample.env .env"
+  },
+  "keywords": [
+    "automation",
+    "browser",
+    "testing",
+    "playwright",
+    "login",
+    "logout"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "csv-parser": "^3.2.0",
+    "dotenv": "^17.2.1",
+    "fs-extra": "^11.3.1",
+    "playwright": "1.49.1",
+    "winston": "^3.11.0"
+  }
+}

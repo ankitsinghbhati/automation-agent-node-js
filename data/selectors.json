@@ -1,0 +1,50 @@
+{
+  "default": {
+    "login": {
+      "usernameField": "#username, input[name='username'], input[type='email'], input[name='email']",
+      "passwordField": "#password, input[name='password'], input[type='password']",
+      "submitButton": "button[type='submit'], input[type='submit'], .login-button, #login-button"
+    },
+    "dashboard": {
+      "userMenu": false,
+      "validationElement": ".dashboard-title, .welcome-message, .user-profile, .welcome, h1",
+      "logoutButton": ".logout, .logout-btn, a:contains('Logout'), button:contains('Log out'), .log-out-link"
+    }
+  },
+  "practice.expandtesting.com": {
+    "login": {
+      "usernameField": "#username",
+      "passwordField": "#password",
+      "submitButton": "[type='submit']"
+    },
+    "dashboard": {
+      "userMenu": false,
+      "validationElement": "#username",
+      "logoutButton": "[href=\"/logout\"]"
+    }
+  },
+  "testphp.vulnweb.com": {
+    "login": {
+      "usernameField": "[name=\"uname\"]",
+      "passwordField": "[name=\"pass\"]",
+      "submitButton": "[type='submit']"
+    },
+    "dashboard": {
+      "userMenu": false,
+      "validationElement": "#pageName",
+      "logoutButton": "[href=\"logout.php\"]"
+    }
+  },
+  "practicetestautomation.com": {
+    "login": {
+      "usernameField": "[name=\"username\"]",
+      "passwordField": "[name=\"password\"]",
+      "submitButton": "#submit"
+    },
+    "dashboard": {
+      "userMenu": false,
+      "validationElement": ".post-title",
+      "logoutButton": "[href=\"https://practicetestautomation.com/practice-test-login/\"]"
+    }
+  }
+}
